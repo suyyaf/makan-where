@@ -14,8 +14,10 @@ Mobile-first food decider for **Cyberjaya & Putrajaya**. Live: https://makan-whe
 
 ```bash
 npm install && npx playwright install chromium   # one-time
-npm test                        # 31 checks against local index.html
-npm run test:prod               # same suite against the live URL
+npm test                        # smoke + favourites behaviour suite
+npm run test:smoke              # 31 checks against local index.html
+npm run test:favs               # favourites behaviour suite
+npm run test:prod               # smoke against the live URL
 node scripts/refresh-data.mjs            # live Overpass pull + re-inject + OG + CSP hash
 node scripts/refresh-data.mjs --offline  # re-inject last snapshot (data/places.json)
 node scripts/make-og.mjs                 # regenerate icons/og-1200x630.png
