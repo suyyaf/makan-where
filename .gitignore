@@ -1,2 +1,8 @@
 node_modules/
 .vercel/
+
+# env files — never commit
+.env
+.env.*
+!.env.example
+
